@@ -1,0 +1,17 @@
+[package]
+name = "peanut"
+version = "0.1.0"
+edition = "2024"
+
+description = "A macOS sandboxing CLI"
+repository = "https://github.com/blinsay/peanut"
+license = "MIT"
+
+
+[[bin]]
+name = "pnut"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.101"
+clap = { version = "4.5.58", features = ["derive"] }
